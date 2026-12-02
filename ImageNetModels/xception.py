@@ -15,11 +15,11 @@ XCEPTION_PATH = "log/models/XCEPTION_{input_size}_{classes}.h5"
 def getModel(inputSize, classesCount=1000, autoSave=True, path=None):
     """
 
-    Получение модели ИНС для обучения.
+    Get a neural network model for training.
 
-    :param inputSize: size for inputing images. min valid value = 71
-            ожидается в виде массива [sizeW,sizeH,channelsCount]
-    :param classesCount: кол-во классов на выходе. Если не равно 1000, то модель не будет предобучена на наборе imagenet
+    :param inputSize: size for input images. min valid value = 71
+            expected as an array [sizeW, sizeH, channelsCount]
+    :param classesCount: number of output classes. If not equal to 1000, the model will not be pre-trained on the ImageNet dataset
     :return:
     """
     if (path is None):
@@ -48,10 +48,10 @@ def getModel(inputSize, classesCount=1000, autoSave=True, path=None):
 
 def decodeClasses(predictedClasses, top=3, customClasses=None):
     """
-    декодирование полученных классов по предсказанным этой моделью.
+    Decode predicted classes returned by this model.
 
     :param predictedClasses:
-    :param customClasses: должен всегда использоватся, если модель обучена не на imagenet
+    :param customClasses: must always be used if the model is not trained on ImageNet
     :return:
     """
     if (not customClasses is None):

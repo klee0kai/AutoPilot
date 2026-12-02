@@ -1,42 +1,42 @@
-# Авто Пилот 
+# AutoPilot
 
-Проект к выпускной магисторской работе
-
-
-## Задачи:
-* [ ] [Распознование дорожных знаков](RoadSign)
-* [ ] Распознование дорожной разметки
-* [ ] Распознование обьектов: Машины, люди, препятствия
-* [ ] Распознование номеров машин
-* [ ] Распознование звуковых сигналов
-* [ ] Распознование жестов патрульного
+Master's thesis graduation project
 
 
+## Tasks:
+* [ ] [Traffic sign recognition](RoadSign)
+* [ ] Road lane marking recognition
+* [ ] Object recognition: cars, people, obstacles
+* [ ] License plate recognition
+* [ ] Audio signal recognition
+* [ ] Traffic officer gesture recognition
 
-#### Доп. задачи:
-* [ ] Оптимизация работы с использованием видео ряда
-* [ ] Тестирование на игровом движке
-* [ ] Голосовое управление
 
-## Точки входа
 
- * [RoadSign/createDataSetOnPatters.py](RoadSign/start_createDataSetOnPatters.py) - генерирование наборов картинок для обучения 
+#### Additional Tasks:
+* [ ] Performance optimization using video streams
+* [ ] Testing in a game engine
+* [ ] Voice control
+
+## Entry Points
+
+ * [RoadSign/createDataSetOnPatters.py](RoadSign/start_createDataSetOnPatters.py) - generating image datasets for training 
  
- * [RoadSign/explorationDataAnalys.py](RoadSign/explorationDataAnalys.py) - аналитика по сгенерированным картинкам
+ * [RoadSign/explorationDataAnalys.py](RoadSign/explorationDataAnalys.py) - analytics for generated images
  
- * [ImageNetModels/start_test_all_models.py](ImageNetModels/start_test_all_models.py) - сравнение предобученных моделей на стандартных картинках
+ * [ImageNetModels/start_test_all_models.py](ImageNetModels/start_test_all_models.py) - comparing pre-trained models on standard images
          
  * [RoadSign/start_to_train_sign_recognation.py](RoadSign/start_to_train_sign_recognation.py)
-     <b>Запуск:</b>
+     <b>Run:</b>
      
             >> cd <dir>/RoadSign
             >> python start_to_train_sign_recognation.py
             >> tensorboard --logdir=log/tensorboard 
         
-     далее пройти по ссылке: [http://localhost:6006](http://localhost:6006) 
+     then open: [http://localhost:6006](http://localhost:6006) 
 
 
-## Enviroment
+## Environment
     
   * https://pypi.org/project/transliterate/  
        

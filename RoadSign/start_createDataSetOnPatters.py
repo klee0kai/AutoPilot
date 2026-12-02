@@ -20,7 +20,7 @@ import csv
 import uuid
 
 #
-# Загрузка шаблонов с сайта
+# Downloading templates from the website
 #
 #
 #  @Andreykuzubov 2018
@@ -149,8 +149,8 @@ def generateBackgroundImage(imageSize=IMAGE_SIZE, transparent=None):
     """
 
     :param imageSize:
-    :param transparent: None - не делать получпрозрачным
-             иначе максимальное значение прозрачности (0-1)
+    :param transparent: None - do not make semi-transparent;
+             otherwise maximum transparency value (0-1)
     :return:
     """
     global backgroundImages

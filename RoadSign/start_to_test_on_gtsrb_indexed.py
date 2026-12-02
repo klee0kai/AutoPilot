@@ -1,4 +1,4 @@
-# обучение основных архитектур компьютерного зрения на базе дорожных знаков
+# Training major computer vision architectures on a traffic sign dataset
 #
 # AndreyKuzubov
 #
@@ -63,12 +63,12 @@ TEST_MODELS = [
 def next_batch(batch_size, yAsNames=False):
     """
 
-    :param batch_size: размер батча
-    :param yAsNames: если  True, тогда labels будут == строковыми значениями (названиеми знаков)
-        если False - то в виде массива с одно единицей (значищей класс)
+    :param batch_size: batch size
+    :param yAsNames: if True, labels will be string values (sign names);
+        if False, one-hot encoded arrays representing the class
     :return:
-        images - картики знаков
-        labels - названия или массив классов картинки (зависит от yAsNames)
+        images - traffic sign images
+        labels - names or class arrays for the images (depends on yAsNames)
     """
     imgFiles = glob.glob(SOURCE_IMAGES_GROP_MASK)
     random.shuffle(imgFiles)

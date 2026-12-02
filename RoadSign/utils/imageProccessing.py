@@ -83,12 +83,12 @@ def blur(sourceFile, destinationFile, radius=100, sigma=1):
 
 def boxFilter(sourceImage, boxSize=3, boxScalar=None, padding="VALID"):
     """
-    box фильтр - размытие изображения
-    :param sourceImage: исходное изображение
-    :param boxScalar: множетель ядра фильтра - определяет яркость полученного зображения
-            если boxScalar = 1/boxSize**2 - яркость не меняется
-    :param padding: исходное изображение
-    :return: обработанное изображение
+    Box filter - image blurring
+    :param sourceImage: source image
+    :param boxScalar: filter kernel multiplier - determines the brightness of the resulting image
+            if boxScalar = 1/boxSize**2 - brightness remains unchanged
+    :param padding: convolution padding mode
+    :return: processed image
     """
     if (boxScalar is None):
         boxScalar = 1. / boxSize ** 2
@@ -108,7 +108,7 @@ def boxFilter(sourceImage, boxSize=3, boxScalar=None, padding="VALID"):
     y_image = y_image.transpose((3, 1, 2, 0,))
     y_image = y_image.reshape(y_image.shape[1:])
 
-    # обработка засветов
+    # handle overexposure / clipping
     y_image = np.minimum(y_image, 255)
     y_image = np.maximum(y_image, 0)
     newImage = Image.fromarray(y_image.astype(np.uint8), sourceImage.mode)

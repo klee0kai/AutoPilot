@@ -18,8 +18,8 @@ def scroppingImage(sourceImage, vertical_cropping=(2, 2), horizontal_croping=(4,
     """
 
     :param sourceImage:
-    :param vertical_cropping: кол-во пикселей обрезать сверху и снизу
-    :param horizontal_croping: кол-во пикселей обрезать слева и справа
+    :param vertical_cropping: number of pixels to crop from top and bottom
+    :param horizontal_croping: number of pixels to crop from left and right
     :return:
     """
     model = Sequential()

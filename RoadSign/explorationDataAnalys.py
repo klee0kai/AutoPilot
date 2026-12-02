@@ -13,7 +13,7 @@ os.environ['TF_CPP_MIN_LOG_LEVEL'] = '2'
 DEBUG = False
 
 #
-# Аналитика обучающих данных
+# Training data analytics
 #
 #   @AndreyKuzubov 2018
 
@@ -55,7 +55,7 @@ def __datasetStatistic(picdataset, tag):
     gs = gridspec.GridSpec(len(picdataset), 4, wspace=0.1, hspace=0.1)
     fig = plt.figure(figsize=(7, 20))
 
-    # bars1 - кол-во в наборе
+    # bars1 - count in dataset
     axBars = plt.subplot(gs[:, 2:4])
     axBars.axis('off')
     rect = axBars.barh(
@@ -68,13 +68,13 @@ def __datasetStatistic(picdataset, tag):
     # axBars.grid(True)
     autolabelH(rect, axBars)
 
-    # визуализация картинок
+    # image visualization
     axPics = [plt.subplot(gs[i, 1]) for i in range(len(picdataset))]
     for i, axPic in enumerate(axPics):
         axPic.axis('off')
         axPic.imshow(picdataset[i]['glueList'])
 
-    # подпись набора
+    # dataset label
     axTexts = [plt.subplot(gs[i, 0]) for i in range(len(picdataset))]
     for i, axText in enumerate(axTexts):
         axText.axis('off')

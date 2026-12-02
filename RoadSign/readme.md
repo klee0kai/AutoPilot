@@ -1,30 +1,30 @@
-## Распознавание дорожных знаков 
+## Traffic Sign Recognition
 
-Распозноваиние дорожных знаков реализовано на основе НС. 
+Traffic sign recognition is implemented using neural networks.
 
-#### Этапы:
-1) [Поготовка тренировочных данных](start_createDataSetOnPatters.py): 
+#### Stages:
+1) [Training data preparation](start_createDataSetOnPatters.py): 
   
-    * [x] Выгрузка всех классов знаков и их названии
+    * [x] Downloading all sign classes and their names
      
-        * [x] Набор [<b>GTSRB</b>](http://benchmark.ini.rub.de/?section=gtsrb&subsection=dataset)
-        * [x] Набор [<b>DorZnaki</b>](http://www.artpatch.ru/dorznaki.html) 
-        * [x] Набор фоновых картинок [openimages](https://storage.googleapis.com/openimages/web/index.html)
+        * [x] [<b>GTSRB</b>](http://benchmark.ini.rub.de/?section=gtsrb&subsection=dataset) dataset
+        * [x] [<b>DorZnaki</b>](http://www.artpatch.ru/dorznaki.html) dataset 
+        * [x] Background images dataset [openimages](https://storage.googleapis.com/openimages/web/index.html)
          
-    * [ ] Создание всех возможных (допустимых) искажений (Освещение, обрезка, повороты).
+    * [ ] Generating all possible (valid) distortions (lighting, cropping, rotations).
         
-        * [x] Смещение с масштабированием с использованием фонового изображения
-        * [x] Затемнение, засветление, повороты
-        * [x] Наложение полупрозрачных шумовых изображений
+        * [x] Shifting and scaling with a background image
+        * [x] Darkening, brightening, rotations
+        * [x] Overlaying semi-transparent noise images
         
-    * [ ] Создание набора с несколькими обьектами на картинке (для задачи обнаружения)
-    * [ ] Отображение набора данных
+    * [ ] Creating a dataset with multiple objects per image (for object detection)
+    * [ ] Dataset visualization
 
-2) Обучение ИНС
+2) Neural Network Training
 
-    * [ ] Классификатор
+    * [ ] Classifier
     
-        * [ ] На базе готовых
+        * [ ] Based on pre-trained models
         
             * [x] Xception
             * [ ] VGG16
@@ -38,23 +38,23 @@
             * [x] DenseNet
             * [x] NASNet
             
-        * [ ] Собственная разработка
+        * [ ] Custom architecture
         
-        * [ ] Сравнение обученных моделей на наборе [<b>GTSRB</b>](http://benchmark.ini.rub.de/?section=gtsrb&subsection=dataset) и [<b>DorZnaki</b>](http://www.artpatch.ru/dorznaki.html)  
+        * [ ] Comparing trained models on the [<b>GTSRB</b>](http://benchmark.ini.rub.de/?section=gtsrb&subsection=dataset) and [<b>DorZnaki</b>](http://www.artpatch.ru/dorznaki.html) datasets  
         
-    * [ ] Обнаружение и локализация
+    * [ ] Detection and localization
     
-        * [ ] Yolo detetction
+        * [ ] YOLO detection
         
-        * [ ] Обнаружение с использованием фильтров и выделения фигур
+        * [ ] Detection using filters and shape extraction
         
-        * [ ] Распознование на упрощенном ИНС всех знаков, его отсутствия. 
-        Возможно оценка по простым признакам группы знаков и его важность. 
+        * [ ] Recognition of all signs and sign absence using a simplified neural network. 
+        Possibly estimating the sign group and its importance from simple features. 
         
-    * [ ] Перенос на систему реального времени
+    * [ ] Porting to a real-time system
     
     
-#### Enviroment
+#### Environment
    
    * HomeBrew - https://brew.sh/index_ru
    * ImageMagic - http://www.imagemagick.org/script/download.php
@@ -71,8 +71,8 @@
 * https://habr.com/post/163663/
 * https://habr.com/post/142818/
 * https://habr.com/company/newprolab/blog/334618/
-* Посмотреть https://gym.openai.com
-* ГОСТ Р 52290— 2004
+* Check out https://gym.openai.com
+* GOST R 52290-2004 (Russian traffic sign standard)
 * http://www.artpatch.ru/dorznaki.html
 * https://habr.com/company/newprolab/blog/334618/
 * http://www.chioka.in/class-imbalance-problem/

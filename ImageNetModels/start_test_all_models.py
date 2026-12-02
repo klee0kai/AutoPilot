@@ -28,9 +28,9 @@ import ImageNetModels.nasnet as nasnet
 os.environ['KMP_DUPLICATE_LIB_OK'] = 'True'
 os.environ['TF_CPP_MIN_LOG_LEVEL'] = '2'
 
-# этапы
-# обработка всех исходных изображений в единых размер
-# предсказание каждой моделью по картинкам
+# Stages:
+# resize all source images to a uniform size
+# run prediction for each model on the images
 
 IMAGE_SIZE = 224
 

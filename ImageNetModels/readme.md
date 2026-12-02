@@ -1,6 +1,6 @@
-## Исследование готовых моделей ImageNet
+## Study of Pre-trained ImageNet Models
 
-#### Модели:
+#### Models:
 
  * [x] Xception
  * [ ] VGG16
@@ -15,7 +15,7 @@
    
   
     
-#### Enviroment
+#### Environment
    
    * Python 3 
    * TensorFlow
